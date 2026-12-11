@@ -65,16 +65,16 @@ Here are some ideas to get you started:
 ## 👣 Recent activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/andibraeu/reclaim-your-internet/pull/3) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-2. 🎉 Merged PR [#1](https://github.com/andibraeu/reclaim-your-internet/pull/1) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-3. ℹ️ Unassigned issue [#2](https://github.com/andibraeu/reclaim-your-internet/issues/2) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-4. ℹ️ Assigned issue [#2](https://github.com/andibraeu/reclaim-your-internet/issues/2) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-5. ℹ️ Assigned PR [#3](https://github.com/andibraeu/reclaim-your-internet/pull/3) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-6. 💪 Opened PR [#3](https://github.com/andibraeu/reclaim-your-internet/pull/3) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-7. ℹ️ Assigned PR [#1](https://github.com/andibraeu/reclaim-your-internet/pull/1) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-8. 💪 Opened PR [#1](https://github.com/andibraeu/reclaim-your-internet/pull/1) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-9. 💪 Opened PR [#57](https://github.com/weimarnetz/packages/pull/57) in [weimarnetz/packages](https://github.com/weimarnetz/packages)
-10. 🎉 Merged PR [#56](https://github.com/weimarnetz/packages/pull/56) in [weimarnetz/packages](https://github.com/weimarnetz/packages)
+1. 🎉 Merged PR [#4](https://github.com/andibraeu/reclaim-your-internet/pull/4) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+2. ℹ️ Assigned PR [#4](https://github.com/andibraeu/reclaim-your-internet/pull/4) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+3. 💪 Opened PR [#4](https://github.com/andibraeu/reclaim-your-internet/pull/4) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+4. 🎉 Merged PR [#3](https://github.com/andibraeu/reclaim-your-internet/pull/3) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+5. 🎉 Merged PR [#1](https://github.com/andibraeu/reclaim-your-internet/pull/1) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+6. ℹ️ Unassigned issue [#2](https://github.com/andibraeu/reclaim-your-internet/issues/2) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+7. ℹ️ Assigned issue [#2](https://github.com/andibraeu/reclaim-your-internet/issues/2) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+8. ℹ️ Assigned PR [#3](https://github.com/andibraeu/reclaim-your-internet/pull/3) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+9. 💪 Opened PR [#3](https://github.com/andibraeu/reclaim-your-internet/pull/3) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+10. ℹ️ Assigned PR [#1](https://github.com/andibraeu/reclaim-your-internet/pull/1) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
 <!--END_SECTION:activity-->
 
 
