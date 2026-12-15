@@ -65,16 +65,16 @@ Here are some ideas to get you started:
 ## 👣 Recent activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#9489](https://github.com/openwrt/luci/pull/9489) in [openwrt/luci](https://github.com/openwrt/luci)
-2. 💪 Opened PR [#9489](https://github.com/openwrt/luci/pull/9489) in [openwrt/luci](https://github.com/openwrt/luci)
-3. 🎉 Merged PR [#4](https://github.com/andibraeu/reclaim-your-internet/pull/4) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-4. ℹ️ Assigned PR [#4](https://github.com/andibraeu/reclaim-your-internet/pull/4) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-5. 💪 Opened PR [#4](https://github.com/andibraeu/reclaim-your-internet/pull/4) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-6. 🎉 Merged PR [#3](https://github.com/andibraeu/reclaim-your-internet/pull/3) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-7. 🎉 Merged PR [#1](https://github.com/andibraeu/reclaim-your-internet/pull/1) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-8. ℹ️ Unassigned issue [#2](https://github.com/andibraeu/reclaim-your-internet/issues/2) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-9. ℹ️ Assigned issue [#2](https://github.com/andibraeu/reclaim-your-internet/issues/2) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-10. ℹ️ Assigned PR [#3](https://github.com/andibraeu/reclaim-your-internet/pull/3) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+1. 💪 Opened PR [#58](https://github.com/weimarnetz/packages/pull/58) in [weimarnetz/packages](https://github.com/weimarnetz/packages)
+2. 🎉 Merged PR [#9489](https://github.com/openwrt/luci/pull/9489) in [openwrt/luci](https://github.com/openwrt/luci)
+3. 💪 Opened PR [#9489](https://github.com/openwrt/luci/pull/9489) in [openwrt/luci](https://github.com/openwrt/luci)
+4. 🎉 Merged PR [#4](https://github.com/andibraeu/reclaim-your-internet/pull/4) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+5. ℹ️ Assigned PR [#4](https://github.com/andibraeu/reclaim-your-internet/pull/4) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+6. 💪 Opened PR [#4](https://github.com/andibraeu/reclaim-your-internet/pull/4) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+7. 🎉 Merged PR [#3](https://github.com/andibraeu/reclaim-your-internet/pull/3) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+8. 🎉 Merged PR [#1](https://github.com/andibraeu/reclaim-your-internet/pull/1) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+9. ℹ️ Unassigned issue [#2](https://github.com/andibraeu/reclaim-your-internet/issues/2) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+10. ℹ️ Assigned issue [#2](https://github.com/andibraeu/reclaim-your-internet/issues/2) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
 <!--END_SECTION:activity-->
 
 
