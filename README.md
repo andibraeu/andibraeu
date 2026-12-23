@@ -65,16 +65,16 @@ Here are some ideas to get you started:
 ## 👣 Recent activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#7](https://github.com/andibraeu/reclaim-your-internet/pull/7) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-2. ℹ️ Assigned PR [#7](https://github.com/andibraeu/reclaim-your-internet/pull/7) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-3. 💪 Opened PR [#7](https://github.com/andibraeu/reclaim-your-internet/pull/7) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-4. 🎉 Merged PR [#6](https://github.com/andibraeu/reclaim-your-internet/pull/6) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-5. ℹ️ Assigned PR [#24](https://github.com/andibraeu/25jahre-slides/pull/24) in [andibraeu/25jahre-slides](https://github.com/andibraeu/25jahre-slides)
-6. 💪 Opened PR [#24](https://github.com/andibraeu/25jahre-slides/pull/24) in [andibraeu/25jahre-slides](https://github.com/andibraeu/25jahre-slides)
-7. ℹ️ Assigned PR [#6](https://github.com/andibraeu/reclaim-your-internet/pull/6) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-8. 💪 Opened PR [#6](https://github.com/andibraeu/reclaim-your-internet/pull/6) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
-9. 💪 Opened PR [#58](https://github.com/weimarnetz/packages/pull/58) in [weimarnetz/packages](https://github.com/weimarnetz/packages)
-10. 🎉 Merged PR [#9489](https://github.com/openwrt/luci/pull/9489) in [openwrt/luci](https://github.com/openwrt/luci)
+1. 🗣 Commented on [#762](https://github.com/freifunk/directory.api.freifunk.net/pull/762#issuecomment-8009225826) in [freifunk/directory.api.freifunk.net](https://github.com/freifunk/directory.api.freifunk.net)
+2. 🗣 Commented on [#761](https://github.com/freifunk/directory.api.freifunk.net/pull/761#issuecomment-8009110530) in [freifunk/directory.api.freifunk.net](https://github.com/freifunk/directory.api.freifunk.net)
+3. 🎉 Merged PR [#7](https://github.com/andibraeu/reclaim-your-internet/pull/7) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+4. ℹ️ Assigned PR [#7](https://github.com/andibraeu/reclaim-your-internet/pull/7) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+5. 💪 Opened PR [#7](https://github.com/andibraeu/reclaim-your-internet/pull/7) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+6. 🎉 Merged PR [#6](https://github.com/andibraeu/reclaim-your-internet/pull/6) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+7. ℹ️ Assigned PR [#24](https://github.com/andibraeu/25jahre-slides/pull/24) in [andibraeu/25jahre-slides](https://github.com/andibraeu/25jahre-slides)
+8. 💪 Opened PR [#24](https://github.com/andibraeu/25jahre-slides/pull/24) in [andibraeu/25jahre-slides](https://github.com/andibraeu/25jahre-slides)
+9. ℹ️ Assigned PR [#6](https://github.com/andibraeu/reclaim-your-internet/pull/6) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
+10. 💪 Opened PR [#6](https://github.com/andibraeu/reclaim-your-internet/pull/6) in [andibraeu/reclaim-your-internet](https://github.com/andibraeu/reclaim-your-internet)
 <!--END_SECTION:activity-->
 
 
